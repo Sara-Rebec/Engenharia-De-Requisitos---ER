@@ -56,7 +56,7 @@
 
  - ### [Unidade 6](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/tree/main/Unidade%206)
 
- [História em quadrinhos](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%206/Historia-em-quadrinhos.md)
+ [Gerenciamento de Requisitos no Contexto Ágil](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%206/Historia-em-quadrinhos.md)
 
  [Infográfico Ágil: Requisitos, Práticas e Valor](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%206/Infogr%C3%A1fico%20%C3%81gil_%20Requisitos%2C%20Pr%C3%A1ticas%20e%20Valor.png)
 
