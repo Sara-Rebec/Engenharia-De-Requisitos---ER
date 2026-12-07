@@ -36,3 +36,20 @@
 
  [Aula 07_ISO/IEC 25010](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%204/Aula-07_ISO-IEC-25010.md)
 
+- ### [Unidade 5](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/tree/main/Unidade%205)
+
+  [Atividade UML Respondida](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/Atividade_UML_Respondida%20(1).docx.pdf)
+
+  [Diagrama de Caso de Uso](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/Diagrama%20de%20Caso%20de%20Uso.jpg)
+
+  [Diagrama de Classe](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/Diagrama%20de%20Classe.jpg)
+
+  [Perguntas Requisitos Modelagem UML Respondidas](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/Perguntas_Requisitos_Modelagem_UML_Respondidas.docx.pdf)
+
+  [Product Vision Canvas](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/Product%20Vision%20Canvas.png)
+
+  [Projeto Final](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/ProjetoFinal.md)
+
+  [Sistema de Gestão para Estética Automotiva](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/SISTEMA%20DE%20GEST%C3%83O%20PARA%20EST%C3%89TICA%20AUTOMOTIVA.pdf)
+
+  [U.C. Battle — Engenharia de Requisitos e UML](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/U.C.%20Battle%20%E2%80%94%20Engenharia%20de%20Requisitos%20e%20UML.pdf)
