@@ -145,4 +145,4 @@ Lucas Martins Barreto <br>
 Yuri Marques <br>
 João Pedro Duarte <br>
 Henrique Mota <br>
-Sara Rebeca 
+Sara Rebeca do Rosario Soares <br>
