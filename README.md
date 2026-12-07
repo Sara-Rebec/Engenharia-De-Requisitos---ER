@@ -54,4 +54,10 @@
 
  [U.C. Battle — Engenharia de Requisitos e UML](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%205/U.C.%20Battle%20%E2%80%94%20Engenharia%20de%20Requisitos%20e%20UML.pdf)
 
+ - ### [Unidade 6](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/tree/main/Unidade%206)
+
+ [História em quadrinhos](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%206/Historia-em-quadrinhos.md)
+
+ [Infográfico Ágil: Requisitos, Práticas e Valor](https://github.com/Sara-Rebec/Engenharia-De-Requisitos---ER/blob/main/Unidade%206/Infogr%C3%A1fico%20%C3%81gil_%20Requisitos%2C%20Pr%C3%A1ticas%20e%20Valor.png)
+
  
