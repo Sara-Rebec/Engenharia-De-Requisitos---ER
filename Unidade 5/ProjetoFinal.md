@@ -15,7 +15,8 @@
 
 ---
 
-> Feitos por Lucas Martins Barreto, Yuri Marques Oliveira, Lucas De Oliveira Andrade, João Pedro Duarte, Henrique Mota Monteiro
+> Feitos por Lucas Martins Barreto, Yuri Marques Oliveira, Lucas De Oliveira Andrade, João Pedro Duarte, Sara Rebeca do Rosario Soares, Henrique Mota Monteiro
+
 
 ## 📋 Sobre o Projeto
 
