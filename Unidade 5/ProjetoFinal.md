@@ -15,6 +15,8 @@
 
 ---
 
+> Feitos por Lucas Martins Barreto, Yuri Marques Oliveira, Lucas De Oliveira Andrade, João Pedro Duarte, Henrique Mota Monteiro
+
 ## 📋 Sobre o Projeto
 
 A **Estética Marques** simula o ecossistema digital de uma estética automotiva de alto padrão. O sistema atende a dois perfis distintos em uma única aplicação:
