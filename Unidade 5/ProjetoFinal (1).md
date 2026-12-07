@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🏎️ PK Estética Automotiva
+#  PK Estética Automotiva
 
 **Backlog do produto — requisitos, histórias de usuário e critérios de aceitação da plataforma web.**
 
@@ -14,11 +14,11 @@
 
 ---
 
-## 📋 Visão do Produto
+##  Visão do Produto
 
 A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiência simples, transparente e personalizada para proprietários de veículos. O produto conecta a descoberta do serviço à cotação, ao agendamento, ao acompanhamento do atendimento e à fidelização do cliente.
 
-### 🎯 Objetivos
+###  Objetivos
 
 - Informar preços fechados conforme o porte do veículo.
 - Recomendar o tratamento mais adequado a partir das necessidades do cliente.
@@ -26,7 +26,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 - Registrar o estado do veículo no check-in e acompanhar cada etapa do serviço.
 - Medir a satisfação e incentivar a recorrência dos clientes.
 
-### 👥 Personas
+###  Personas
 
 | Persona | Necessidade principal |
 | :--- | :--- |
@@ -36,7 +36,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## 🗂️ Épicos
+##  Épicos
 
 | Épico | Objetivo |
 | :--- | :--- |
@@ -49,9 +49,9 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## ✨ Backlog Priorizado
+##  Backlog Priorizado
 
-### 🔴 Must — Obrigatório
+###  Must — Obrigatório
 
 | ID | História de Usuário | Critérios de Aceitação |
 | :--- | :--- | :--- |
@@ -66,7 +66,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 | **US09** | Como usuário, quero navegar pelas páginas por meio do menu lateral, para acessar rapidamente todas as áreas. | As rotas usam hash; o menu apresenta o estado atual; a navegação é preservada após F5 e funciona em dispositivos móveis. |
 | **US10** | Como usuário, quero usar temas claro e escuro, para adequar a interface à minha preferência. | A escolha é persistida; a primeira visita usa a preferência do sistema; o contraste permanece adequado nos dois temas. |
 
-### 🟡 Should — Importante
+###  Should — Importante
 
 | ID | História de Usuário | Critérios de Aceitação |
 | :--- | :--- | :--- |
@@ -78,7 +78,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 | **US16** | Como cliente, quero avaliar o atendimento por NPS, para registrar minha satisfação. | Após a entrega, é possível informar uma nota de 0 a 10 e registrar comentários quando aplicável. |
 | **US17** | Como usuário, quero avisos visuais e acessíveis, para compreender mensagens de sucesso, erro e confirmação. | Ações críticas possuem confirmação; mensagens aparecem por toast ou diálogo e são anunciadas por tecnologia assistiva. |
 
-### 🟢 Could — Desejável
+###  Could — Desejável
 
 | ID | História de Usuário | Critérios de Aceitação |
 | :--- | :--- | :--- |
@@ -96,7 +96,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## ✅ Critérios Transversais de Aceitação
+##  Critérios Transversais de Aceitação
 
 - Dados devem ser persistidos no navegador por meio do `LocalStorage` ou `SessionStorage` com tratamento de falha.
 - APIs externas devem possuir timeout e mensagem clara de indisponibilidade.
@@ -109,7 +109,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## 🧪 Requisitos Não Funcionais
+##  Requisitos Não Funcionais
 
 | Categoria | Requisito | Validação |
 | :--- | :--- | :--- |
@@ -123,7 +123,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## 📊 Métricas de Sucesso
+##  Métricas de Sucesso
 
 | Métrica | Meta |
 | :--- | :--- |
@@ -134,7 +134,7 @@ A **PK Estética Automotiva** é uma plataforma digital que oferece uma experiê
 
 ---
 
-## 🔗 Repositórios Relacionados
+##  Repositórios Relacionados
 
 - [Estética Automotiva Marques](https://github.com/LucasOlvrAndrade/estetica-marques)
 - [Engenharia de Requisitos 2026.2](https://github.com/joaopedroduarteborges/Engenharia_De_Requisitos_2026_2)
